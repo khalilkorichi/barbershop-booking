@@ -19,9 +19,9 @@ const seedAdmin = async () => {
     if (!existingAdmin) {
       await Admin.create({
         username: 'admin',
-        password: 'admin123',
+        password: 'Admin123',
       });
-      console.log('✅ Admin created (username: admin, password: admin123)');
+      console.log('✅ Admin created (username: admin, password: Admin123)');
     } else {
       console.log('ℹ️  Admin already exists');
     }
